@@ -1,0 +1,62 @@
+html {
+    font-size: 100%;
+    background-color: rgb(255, 255, 255);
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+h3 {
+    font-size: 1.125rem;
+}
+
+.apresentacao {
+    font-size: 1.125rem;
+}
+
+.metadados {
+    font-size: .875;
+    font-weight: 400;
+    font-style: italic;
+    line-height: 1.4;
+    font: .875rem/1.4 Arial, sans-serif;
+}
+
+.cabecalho {
+    text-align: center;
+}
+
+.resumo {
+    text-align: start;
+    text-indent: 1.5em;
+}
+
+.identificacao {
+    text-transform: uppercase;
+    letter-spacing: .08em;
+}
+
+.experimento-espacos {
+    word-spacing: .25em;
+}
+
+a {
+    text-decoration: underline;
+    color: rgb(255, 187, 0);
+}
+
+.mensagem-pre {
+    white-space: pre-wrap;
+}
