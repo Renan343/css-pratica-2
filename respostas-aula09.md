@@ -3,7 +3,7 @@
 ## Resolver 2 e 3
 
 ## Passo 2
-
+Pois ela não definia 
 
 ## Passo 8
 inline: Sim, estão na mesma linha. Sim eles são dimensionados.
